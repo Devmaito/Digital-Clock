@@ -1,0 +1,14 @@
+body {
+  background: black;
+  color: #22d3ee;
+  font-family: "Courier New", monospace;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+#clock {
+  font-size: 60px;
+  text-shadow: 0 0 15px #22d3ee;
+}
